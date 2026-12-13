@@ -1,7 +1,7 @@
 {
   "name": "pycodeloop",
-  "displayName": "CodeLoop — AI Coding Agent",
-  "description": "Agentic AI coding assistant in your VS Code sidebar — chat with Anthropic Claude, OpenAI, Gemini, Grok, Groq, AWS Bedrock, Moonshot Kimi, DeepSeek, Together AI Llama, Alibaba Qwen, NVIDIA NIM, or a local Ollama/LM Studio model to read, edit, and run code in your workspace.",
+  "displayName": "CodeLoop â€” AI Coding Agent",
+  "description": "Agentic AI coding assistant in your VS Code sidebar â€” chat with Anthropic Claude, OpenAI, Gemini, Grok, Groq, AWS Bedrock, Moonshot Kimi, DeepSeek, Together AI Llama, Alibaba Qwen, NVIDIA NIM, or a local Ollama/LM Studio model to read, edit, and run code in your workspace.",
   "version": "0.5.0",
   "publisher": "fernandocelmer",
   "repository": {
@@ -70,17 +70,17 @@
       },
       {
         "command": "pycodeloop.selectProvider",
-        "title": "CodeLoop: Select Provider…",
+        "title": "CodeLoop: Select Providerâ€¦",
         "icon": "$(plug)"
       },
       {
         "command": "pycodeloop.selectConfig",
-        "title": "CodeLoop: Select Provider Config File…",
+        "title": "CodeLoop: Select Provider Config Fileâ€¦",
         "icon": "$(gear)"
       },
       {
         "command": "pycodeloop.selectSession",
-        "title": "CodeLoop: Switch Session…",
+        "title": "CodeLoop: Switch Sessionâ€¦",
         "icon": "$(history)"
       }
     ],
@@ -157,7 +157,7 @@
         "pycodeloop.delegation": {
           "type": "boolean",
           "default": false,
-          "description": "Expose a delegate tool that spawns read-only sub-agents for independent subtasks — several delegate calls in one turn run in parallel. Off by default."
+          "description": "Expose a delegate tool that spawns read-only sub-agents for independent subtasks â€” several delegate calls in one turn run in parallel. Off by default."
         },
         "pycodeloop.memory": {
           "type": "boolean",
@@ -167,7 +167,7 @@
         "pycodeloop.workspace": {
           "type": "boolean",
           "default": true,
-          "description": "Jail read_file/write_file/edit_file/delete_file/grep/glob to the workspace root. Does NOT cover bash/git, which run arbitrary shell commands — their only guardrail is the confirm prompt. On by default."
+          "description": "Jail read_file/write_file/edit_file/delete_file/grep/glob to the workspace root. Does NOT cover bash/git, which run arbitrary shell commands â€” their only guardrail is the confirm prompt. On by default."
         },
         "pycodeloop.autoApprove": {
           "type": "boolean",
@@ -200,6 +200,15 @@
     "eslint": "^9.39.5",
     "globals": "^15.15.0",
     "typescript": "^5.4.0",
-    "typescript-eslint": "^8.67.0"
+    "typescript-eslint": "^8.75.0"
+  },
+  "overrides": {
+    "eslint": {
+      "minimatch": {
+        "brace-expansion": "^1.1.21"
+      }
+    },
+    "cross-spawn": "^7.1.1",
+    "js-yaml": "^4.3.2"
   }
 }
