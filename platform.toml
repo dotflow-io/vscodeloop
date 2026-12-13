@@ -1,0 +1,13 @@
+[project]
+name = "vscodeloop"
+type = "plugin"
+ci = "github"
+language = "node"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/vscodeloop"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
