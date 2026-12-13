@@ -11,3 +11,13 @@ repo = "dotflow-io/vscodeloop"
 [release]
 strategy = "semver"
 changelog = "conventional"
+
+[deploy]
+
+[[deploy.targets]]
+name = "marketplace"
+kind = "vscode"
+run_by = "github_actions"
+workflow = "marketplace-publish.yml"
+stages = ["marketplace"]
+registry = "marketplace"
