@@ -19,11 +19,17 @@ function toolIcon(name) {
 
 const FILE_TOOLS = new Set(["read_file", "write_file", "edit_file", "delete_file"]);
 
+const MAX_ARGS_PREVIEW = 80;
+
+function truncatePreview(text) {
+  return text.length > MAX_ARGS_PREVIEW ? text.slice(0, MAX_ARGS_PREVIEW) + "…" : text;
+}
+
 function argsPreview(args) {
   try {
-    return JSON.stringify(args);
+    return truncatePreview(JSON.stringify(args));
   } catch {
-    return String(args);
+    return truncatePreview(String(args));
   }
 }
 
